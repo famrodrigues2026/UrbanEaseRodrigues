@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>UrbanEase Rodrigues — Serviços com Conforto e Confiança</title>
+  <meta name="description" content="UrbanEase Rodrigues — serviços domésticos, cuidado de crianças e idosos, motorista, distribuição e muito mais. Localidade: Glória do Ribatejo."/>
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0f1724;
+      --card:#0b1220;
+      --muted:#94a3b8;
+      --accent:#60a5fa;
+      --accent-2:#7c3aed;
+      --glass: rgba(255,255,255,0.04);
+      --maxw:1100px;
+      --radius:14px;
+      color-scheme: dark;
+      color: #e6eef8;
+      font-family: 'Inter', system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      background:
+        radial-gradient(1200px 600px at 10% 10%, rgba(124,58,237,0.12), transparent 10%),
+        radial-gradient(900px 400px at 95% 90%, rgba(96,165,250,0.06), transparent 10%),
+        linear-gradient(180deg,#071024 0%, #071427 100%);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      padding:48px 20px;
+      display:flex;
+      justify-content:center;
+      align-items:flex-start;
+      gap:24px;
+      min-height:100vh;
+    }
+    .container{width:100%; max-width:var(--maxw); margin:0 auto;}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01)); border-radius:var(--radius); padding:28px; box-shadow: 0 6px 30px rgba(2,6,23,0.6); border: 1px solid rgba(255,255,255,0.03);}
+    header.hero{display:grid; grid-template-columns: 1fr 420px; gap:28px; align-items:center;}
+    .brand{display:flex; gap:18px; align-items:center;}
+    .logo{width:72px; height:72px; flex:0 0 72px; display:grid; place-items:center; border-radius:14px; background:linear-gradient(135deg,var(--accent),var(--accent-2)); box-shadow: 0 6px 30px rgba(96,165,250,0.08), inset 0 -6px 18px rgba(255,255,255,0.06); color: white; font-weight:700; font-size:20px;}
+    h1{margin:0; font-size:28px; line-height:1.05; letter-spacing:-0.3px;}
+    .tagline{color:var(--muted); margin-top:8px; font-size:15px;}
+    .quick-contact{background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01)); border-radius:12px; padding:18px; display:flex; flex-direction:column; gap:12px; justify-content:center; align-items:stretch; border:1px solid rgba(255,255,255,0.02);}
+    .quick-contact p{margin:0;color:var(--muted);font-size:14px}
+    .btn{display:inline-flex; align-items:center; gap:10px; padding:10px 14px; background:linear-gradient(90deg,var(--accent),var(--accent-2)); color:#06202b; font-weight:600; border-radius:10px; text-decoration:none; border:none; cursor:pointer; justify-content:center; box-shadow: 0 8px 24px rgba(92,120,255,0.12);}
+    .sections{margin-top:20px; display:grid; grid-template-columns: 1fr 360px; gap:24px; align-items:start;}
+    main{display:flex; flex-direction:column; gap:18px;}
+    .section{padding:18px; border-radius:12px; background:var(--card); border:1px solid rgba(255,255,255,0.02);}
+    h2{margin:0 0 8px 0; font-size:18px;}
+    p.lead{color:var(--muted); margin:0 0 12px 0; font-size:15px}
+    .services{display:grid; grid-template-columns: repeat(auto-fit, minmax(180px,1fr)); gap:12px;}
+    .service{background:var(--glass); padding:12px; border-radius:10px; font-weight:600; font-size:14px; color:#eaf3ff; display:flex; gap:10px; align-items:center;}
+    .team{display:grid; gap:12px; grid-template-columns: repeat(auto-fit, minmax(200px,1fr));}
+    .member{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01)); padding:12px; border-radius:12px; display:flex; gap:12px; align-items:center; border:1px solid rgba(255,255,255,0.02);}
+    .avatar{width:56px;height:56px;border-radius:10px; display:grid;place-items:center; background:linear-gradient(135deg, rgba(255,255,255,0.03), rgba(255,255,255,0.01)); font-weight:700;font-size:18px; color:var(--accent); flex:0 0 56px;}
+    .meta small{color:var(--muted);display:block;margin-top:6px;font-size:13px}
+    form.contact{display:flex; flex-direction:column; gap:10px;}
+    label{font-size:13px;color:var(--muted)}
+    input[type="text"], input[type="email"], textarea, input[type="date"], select{background:transparent; color:inherit; border:1px solid rgba(255,255,255,0.04); padding:10px 12px; border-radius:10px; font-size:14px; outline:none;}
+    textarea{min-height:110px;resize:vertical}
+    .row{display:flex;gap:10px}
+    .row .col{flex:1}
+    .note{font-size:13px;color:var(--muted);margin-top:6px}
+    footer{margin-top:18px;color:var(--muted);font-size:13px;text-align:center}
+    @media (max-width:980px){header.hero{grid-template-columns:1fr} .sections{grid-template-columns:1fr} body{padding:28px 14px}}
+    @media (max-width:480px){h1{font-size:22px} .logo{width:56px;height:56px;font-size:18px}}
+    .muted{color:var(--muted)}
+    .pill{display:inline-block;padding:6px 10px;border-radius:999px;background:rgba(255,255,255,0.02);font-weight:600}
+    .legal{font-size:12px;color:var(--muted)}
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <!-- HERO -->
+    <div class="card hero" role="banner" aria-label="UrbanEase Rodrigues — banner">
+      <div>
+        <div class="brand">
+          <div class="logo" aria-hidden="true">UR</div>
+          <div>
+            <h1>UrbanEase Rodrigues</h1>
+            <div class="tagline">Serviços com conforto e confiança — Glória do Ribatejo</div>
+          </div>
+        </div>
+
+        <p class="lead" style="margin-top:18px">
+          Somos uma equipa familiar dedicada a oferecer serviços de apoio doméstico, cuidado de crianças e idosos, motorista, distribuição, e muito mais. Motivados pela vontade de trabalhar, tratamos cada serviço com atenção, responsabilidade e flexibilidade.
+        </p>
+
+        <div style="display:flex;gap:12px;margin-top:18px;flex-wrap:wrap">
+          <a class="btn" href="#contact" title="Contactar via email">Pedir Orçamento</a>
+          <a class="pill" href="#services" style="text-decoration:none">Ver Serviços</a>
+        </div>
+      </div>
+
+      <aside class="quick-contact" aria-label="Contacto rápido">
+        <p><strong>Contacto preferencial:</strong> por e-mail</p>
+        <p class="muted">Indique o seu nome, contacto telefónico, data e serviço pretendido — nós ligamos para combinar.</p>
+        <button class="btn" id="quickEmailBtn" aria-controls="contact">Enviar E-mail</button>
+      </aside>
+    </div>
+
+    <!-- MAIN SECTIONS -->
+    <div class="sections">
+      <main>
+        <!-- Sobre -->
+        <section id="about" class="section" aria-labelledby="aboutTitle">
+          <h2 id="aboutTitle">Sobre Nós</h2>
+          <p class="muted">UrbanEase Rodrigues é uma iniciativa familiar baseada em Glória do Ribatejo. Estamos desempregados, mas decidimos transformar esta fase numa oportunidade de prestar serviços locais de confiança — com flexibilidade e boa vontade.</p>
+        </section>
+
+        <!-- Services -->
+        <section id="services" class="section" aria-labelledby="servicesTitle">
+          <h2 id="servicesTitle">Serviços Disponíveis</h2>
+          <div class="services" role="list">
+            <div class="service" role="listitem">Limpeza doméstica</div>
+            <div class="service" role="listitem">Cuidado de crianças</div>
+            <div class="service" role="listitem">Cuidado de idosos</div>
+            <div class="service" role="listitem">Cozinha / apoio doméstico</div>
+            <div class="service" role="listitem">Motorista (carro disponível)</div>
+            <div class="service" role="listitem">Passeio e cuidado de cães</div>
+            <div class="service" role="listitem">Distribuição / Reposição</div>
+            <div class="service" role="listitem">Operador de caixa</div>
+            <div class="service" role="listitem">Empregado de mesa / balcão</div>
+            <div class="service" role="listitem">Outros serviços mediante acordo</div>
+          </div>
+          <p class="note">Se precisas de um serviço não listado, escreve no e-mail e falamos para avaliar a melhor solução.</p>
+        </section>
+
+        <!-- Team -->
+        <section id="team" class="section" aria-labelledby="teamTitle">
+          <h2 id="teamTitle">Quem Somos</h2>
+          <div class="team">
+            <article class="member" aria-label="Eola, 49 anos">
+              <div class="avatar" aria-hidden="true">E</div>
+              <div class="meta">
+                <strong>Eola — 49 anos</strong>
+                <small>Glória do Ribatejo</small>
+                <small class="muted">Auxiliar de ação educativa • Cozinha • Limpeza doméstica</small>
+                <small class="muted">Disponibilidade total e imediata (dependente de horários de transporte)</small>
+              </div>
+            </article>
+
+            <article class="member" aria-label="Jéssica, 20 anos">
+              <div class="avatar" aria-hidden="true">J</div>
+              <div class="meta">
+                <strong>Jéssica — 20 anos</strong>
+                <small>Glória do Ribatejo</small>
+                <small class="muted">Limpeza doméstica • Tomar conta / passear cães</small>
+              </div>
+            </article>
+
+            <article class="member" aria-label="Cristiano, 28 anos">
+              <div class="avatar" aria-hidden="true">C</div>
+              <div class="meta">
+                <strong>Cristiano — 28 anos</strong>
+                <small>Glória do Ribatejo</small>
+                <small class="muted">Motorista (carro disponível) • Cuidado de crianças/idosos • Limpeza • Reposição • Operador de caixa • Empregado de mesa</small>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- How it works -->
+        <section id="how" class="section" aria-labelledby="howTitle">
+          <h2 id="howTitle">Como Funciona o Contacto</h2>
+          <p class="muted">Pedimos que o primeiro contacto seja por e-mail. No e-mail, indique:</p>
+          <ul class="muted" style="margin:8px 0 0 18px;line-height:1.6">
+            <li>Nome</li>
+            <li>Contacto telefónico</li>
+            <li>Data pretendida</li>
+            <li>Serviço desejado</li>
+            <li>Valor que considera justo (opcional — ajuda a acelerar o orçamento)</li>
+          </ul>
+          <p class="note">Responderemos por chamada para acertar detalhes e confirmar o serviço.</p>
+        </section>
+
+        <!-- FAQ -->
+        <section class="section" aria-labelledby="faqTitle">
+          <h2 id="faqTitle">Perguntas Frequentes</h2>
+          <p class="muted"><strong>Fazem deslocações?</strong> Sim — dentro da zona de Glória do Ribatejo e arredores (a combinar).<br>
+          <strong>Como é o pagamento?</strong> Em dinheiro, MB WAY ou transferência (a combinar no contacto).</p>
+        </section>
+      </main>
+
+      <!-- SIDEBAR: Contact -->
+      <aside class="card" id="contact" aria-labelledby="contactTitle">
+        <h2 id="contactTitle">Contacto / Orçamento</h2>
+        <p class="muted">Primeiro contacto preferencial por e-mail. Preenche o formulário abaixo e abrirá o teu cliente de e-mail com os dados prontos — ou podes enviar diretamente para o e-mail fornecido.</p>
+
+        <form class="contact" id="contactForm" onsubmit="return handleSubmit(event)" aria-label="Formulário de contacto">
+          <label for="name">Nome</label>
+          <input id="name" name="name" type="text" required placeholder="Ex.: Ana Silva" />
+
+          <label for="email">E-mail</label>
+          <input id="email" name="email" type="email" required placeholder="Ex.: exemplo@mail.com" />
+
+          <div class="row">
+            <div class="col">
+              <label for="date">Data pretendida</label>
+              <input id="date" name="date" type="date" />
+            </div>
+            <div class="col">
+              <label for="service">Serviço</label>
+              <select id="service" name="service" required>
+                <option value="">-- selecionar --</option>
+                <option>Limpeza doméstica</option>
+                <option>Cuidados de crianças</option>
+                <option>Cuidados de idosos</option>
+                <option>Motorista</option>
+                <option>Passeio de cães</option>
+                <option>Distribuição / Reposição</option>
+                <option>Empregado de mesa / balcão</option>
+                <option>Outro</option>
+              </select>
+            </div>
+          </div>
+
+          <label for="message">Mensagem / Detalhes</label>
+          <textarea id="message" name="message" placeholder="Indique local, horas, número de horas aproximado, e qualquer informação útil..." ></textarea>
+
+          <label for="price">Valor que considera justo (opcional)</label>
+          <input id="price" name="price" type="text" placeholder="Ex.: 25€ / hora ou 50€ total" />
+
+          <div style="display:flex;gap:10px;margin-top:6px;align-items:center">
+            <button type="submit" class="btn" aria-label="Enviar e-mail">Enviar por E-mail</button>
+            <a class="pill" href="mailto:cristiano.almada1997@gmail.com" id="directMail" style="text-decoration:none">Enviar diretamente</a>
+          </div>
+        </form>
+
+        <div style="margin-top:12px" aria-hidden="true">
+          <small class="muted">Localidade: Glória do Ribatejo • Disponibilidade conforme cada membro</small>
+        </div>
+      </aside>
+    </div>
+
+    <footer class="muted" role="contentinfo" style="margin-top:18px">
+      © UrbanEase Rodrigues — Serviços com Conforto e Confiança • Desenvolvido por si / adaptável conforme necessário
+    </footer>
+
+  </div>
+
+  <!-- Scripts -->
+  <script>
+    const CONTACT_EMAIL = "cristiano.almada1997@gmail.com";
+
+    document.getElementById('quickEmailBtn').addEventListener('click', ()=>{
+      document.getElementById('contact').scrollIntoView({behavior:'smooth', block:'center'});
+    });
+
+    document.getElementById('directMail').setAttribute('href','mailto:'+CONTACT_EMAIL);
+
+    function handleSubmit(e){
+      e.preventDefault();
+      const form = e.target;
+      const name = form.name.value.trim();
+      const email = form.email.value.trim();
+      const date = form.date.value;
+      const service = form.service.value || "Não especificado";
+      const message = form.message.value.trim();
+      const price = form.price.value.trim();
+
+      if(!name || !email || !service){
+        alert('Por favor preencha os campos obrigatórios (Nome, E-mail e Serviço).');
+        return false;
+      }
+
+      const subject = encodeURIComponent('Pedido de Serviço - ' + service + ' (' + name + ')');
+      let body = '';
+      body += 'Nome: ' + name + '\n';
+      body += 'E-mail: ' + email + '\n';
+      if(date) body += 'Data pretendida: ' + date + '\n';
+      body += 'Serviço: ' + service + '\n';
+      if(price) body += 'Valor sugerido: ' + price + '\n';
+      body += '\nDetalhes:\n' + (message || '---') + '\n\n';
+      body += 'Envio feito através do site UrbanEase Rodrigues.';
+
+      const mailto = 'mailto:' + CONTACT_EMAIL + '?subject=' + subject + '&body=' + encodeURIComponent(body);
+      window.location.href = mailto;
+
+      setTimeout(()=> alert('O seu cliente de e-mail deve ter sido aberto. Se não abriu, envie diretamente para: ' + CONTACT_EMAIL), 500);
+      return false;
+    }
+
+    try {
+      const dtInput = document.getElementById('date');
+      if(dtInput && !dtInput.value){
+        const t = new Date();
+        t.setDate(t.getDate()+1);
+        const yyyy = t.getFullYear();
+        const mm = String(t.getMonth()+1).padStart(2,'0');
+        const dd = String(t.getDate()).padStart(2,'0');
+        dtInput.value = yyyy + '-' + mm + '-' + dd;
+      }
+    } catch(e){ /* silent */ }
+  </script>
+</body>
+</html>
